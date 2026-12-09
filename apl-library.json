@@ -1,20 +1,20 @@
 {
-  "name": "zuko",
-  "package": "zuko",
-  "version": "1.0.0",
-  "title": "مكتبة zuko — مكتبة zuko للغة APL للغة APL",
-  "description": "مكتبة zuko للغة APL. كلمات عربية للغة APL تلف حزمة zuko.",
-  "entry": "zuko_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "zuko"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "zuko"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-zuko"
+ "name": "zuko",
+ "package": "zuko",
+ "version": "1.0.0",
+ "title": "مكتبة zuko للغة APL",
+ "description": "مكتبة zuko للغة APL. كلمات عربية للغة APL تلف حزمة zuko.",
+ "entry": "zuko_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "zuko"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "zuko"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-zuko"
 }
